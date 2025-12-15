@@ -1,0 +1,161 @@
+body{
+    background-color: black;
+    margin: 0;
+
+}
+.main{
+    height: 100vh;
+    display: flex;
+    /* font-family: 'Courier New', Courier, monospace; */
+}
+.sidebar{
+    background-color: #000;
+    color: white;
+    width: 300px;
+    margin-right: 10px;
+    border-radius:1rem;
+}
+.library{
+    margin-top: 0.5rem;
+    border-radius: 1rem;
+    height: 100%;
+    padding: 0.75rem 0.75rem;
+    color: white;
+}
+a{
+    color: #fff;
+    text-decoration: none;
+}
+.home{
+    background-color: #121212;
+    border-radius: 1rem;
+    display: flex;
+     flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding: 0.5rem 0.75rem;
+}
+    
+
+
+.options{
+    line-height: 2rem;
+   
+}
+    
+
+.part2{
+    color: white;
+    background-color: #121212;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem;
+}
+.lab-img{
+    height: 1.25rem;
+    width: 1.25rem;
+}
+.lab-icon{
+    color: #fff;
+}
+.box{
+    height: 120px;
+    background-color: #232323;
+    border-radius: 1rem;
+    padding-left: 0.5rem;
+    font-weight: 700;
+}
+.badge{
+    background-color: #fff;
+    border-radius: 100px;
+}
+.main_content{
+    background-color: #121212;
+    flex:1;
+    border-radius: 1rem;
+    overflow: auto;
+    color: white;
+}
+.music_player{
+    background-color: #121212;
+    position: fixed;
+    bottom: 0;
+    height: 70px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 0 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #121212;
+}
+.mid-head{
+    padding-left: 12px;
+}
+.card_container{
+    display: flex;
+    padding:  12px;
+    flex-wrap: wrap;
+}
+.image1{
+    width: 100%;
+    border-radius: 0.50rem;
+}
+.cards{
+    width: 200px;
+    background-color: #232323;
+    border-radius: 0.5rem;
+    color: white;
+    padding: 0.75rem;
+}
+.leftbar{
+    width: 25%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.midbar{
+    width: 50%;
+}
+.upper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lower{
+    display: flex;
+    justify-content: center;
+}
+.progress-bar{
+    width: 60%;
+}
+.upimg{
+    height: 1.5rem;
+    margin-right: 1.75rem;
+}
+.rightbar{
+    width: 25%;
+}
+.footimage{
+    width: 3rem;
+}
+.footer{
+    height: 300px;
+}
+.line{
+    height: 50%;
+    width: 90%;
+    border-top: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
